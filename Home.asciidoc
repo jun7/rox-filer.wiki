@@ -14,7 +14,7 @@ On Bookmarks, when remove dir, then bookmark is `.'. It may be useless but fun.
 
 Send to is not directory. So if you went to send to directory, put file like this:
 
-.foobar.sh 
+.foobar.sh
 ----
 #/bin/sh
 for arg in "$@"
