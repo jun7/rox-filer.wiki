@@ -8,4 +8,4 @@ To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just m
 
 rox searches following dirs. ~/Apps:/usr/local/apps:/usr/apps
 
-To use Thumbs and VideoThumbnail, `Look Inside' and open `AppRun' `Open As Text' and rename `python' of first line to `python2'.
+To use Thumbs and VideoThumbnail, `Look Inside' and open `AppRun' `Open As Text' and rename the `python' of the first line to `python2'.
