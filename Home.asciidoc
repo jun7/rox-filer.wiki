@@ -15,12 +15,12 @@ Thumbs and Video Thumbnail are here: http://www.kerofin.demon.co.uk/rox/utils.ht
 On Bookmarks, when remove dir, then bookmark is `.'. It may be useless but fun.
 
 Send to is not directory. So if you went to send to directory, put foobar.sh file like this:
-+
+----
 #/bin/sh
 for arg in "$@"
 do
   mv "${arg}" ~/foobar/
 done
-+
+----
 ** foobar is directory name **
 
