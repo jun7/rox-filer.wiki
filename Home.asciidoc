@@ -2,7 +2,7 @@ Welcome to the rox-filer wiki!
 
 Tips:
 
-On Bookmarks, when remove dir, then bookmark is '.'. It may be useless but fun.
+On Bookmarks, when remove dir, then bookmark is `.'. It may be useless but fun.
 
 To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just make `Apps' dir on `~' and put them.
 
