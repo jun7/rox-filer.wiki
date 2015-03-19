@@ -8,8 +8,8 @@ To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just m
 
 rox searches following dirs. ~/Apps:/usr/local/apps:/usr/apps
 
-Thumbs and Video Thumbnail are here: http://www.kerofin.demon.co.uk/rox/utils.html
-
 To use Thumbs and VideoThumbnail, `Look Inside' and open `AppRun' `Open As Text' and rename the `python' of the first line to `python2'.
+
+Thumbs and Video Thumbnail are here: http://www.kerofin.demon.co.uk/rox/utils.html
 
 On Bookmarks, when remove dir, then bookmark is `.'. It may be useless but fun.
