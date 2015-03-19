@@ -2,9 +2,9 @@
 
 * huge icon 96 -> 128
 
-* use system 'rox' icon
+* use system `rox' icon
 
-* make relative sym links from 'realpath'
+* make relative sym links from `realpath'
 
 * titlebar's AT
 
@@ -14,8 +14,8 @@
 
 * icon from arch official package
 
-* thumbs dir to .cache
+* thumbs dir to `.cache'
 
-* move positon the 'follow sym links'
+* move positon the `follow sym links'
 
 * key assign [a-z] to search
