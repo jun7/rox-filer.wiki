@@ -1,6 +1,6 @@
 Welcome to the rox-filer wiki!
 
-*Tips*:
+== Tips:
 
 Don't miss Ctrl + [0-1] then [0-1]. This quick bookmark is useful.
 
@@ -12,13 +12,14 @@ Thumbs and Video Thumbnail are here: http://www.kerofin.demon.co.uk/rox/utils.ht
 
 On Bookmarks, when remove dir, then bookmark is `.'. It may be useless but fun.
 
-Send to is not directory. So if you went to send to directory, put foobar.sh file like this:
+Send to is not directory. So if you went to send to directory, put file like this:
+
+.foobar.sh 
 ----
 #/bin/sh
 for arg in "$@"
 do
-  mv "${arg}" ~/foobar/
+  mv "${arg}" ~/foobar/ //<1>
 done
 ----
-_* foobar is directory name_
-
+<1> foobar is directory name
