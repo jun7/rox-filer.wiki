@@ -1,1 +1,9 @@
 Welcome to the rox-filer wiki!
+
+Tips:
+
+On Bookmarks, when remove dir, then bookmark is '.'. It may be useless but fun.
+
+To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just make `Apps' dir on `~' and put them.
+
+To use Thumbs and VideoThumbnail, `Look Inside' and open `AppRun' `Open As Text' and rename `python' of first line to `python2'.
