@@ -8,7 +8,9 @@
 
 * titlebar's AT
 
-* bookmarks, window-move
+* bookmarks
+
+* window-move
 
 * menu-customize
 
