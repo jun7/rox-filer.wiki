@@ -1,5 +1,3 @@
-Changes
-
 * save the auto of display_style
 
 * huge icon 96 -> 128
