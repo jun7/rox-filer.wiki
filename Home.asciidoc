@@ -1,6 +1,6 @@
 Welcome to the rox-filer wiki!
 
-Tips:
+*Tips*:
 
 Don't miss Ctrl + [0-1] then [0-1]. This quick bookmark is useful.
 
@@ -22,5 +22,5 @@ do
   mv "${arg}" ~/foobar/
 done
 ----
-** foobar is directory name **
+_* foobar is directory name_
 
