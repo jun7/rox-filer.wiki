@@ -1,3 +1,6 @@
+* User icons on sym paths. +
+fixed.
+
 * 512pix icon +
 I don't want other filer's users looking down me. So now I have more bigger. +
 It is only shown when the size button is scrolled.
