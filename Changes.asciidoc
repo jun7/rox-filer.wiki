@@ -1,6 +1,6 @@
 * 512pix icon
 
-* Size char at the size button.
+* Size char on the size button.
 
 * Display settings initial check.
 
