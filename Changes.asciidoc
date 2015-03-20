@@ -1,5 +1,6 @@
 * 512pix icon +
-I don't want other filer's users looking down me. So now I have more bigger.
+I don't want other filer's users looking down me. So now I have more bigger. +
+It is only shown when the size button is scrolled.
 
 * Size char at the size button.
 
