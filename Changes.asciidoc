@@ -8,31 +8,31 @@
 
 * huge icon 96 -> 128
 
-* use system `rox' icon
+* use system `rox' icon +
 You can use your own icon at window.
 
 * make relative sym links from `realpath'
 
-* titlebar's AT
+* titlebar's AT +
 Only show if AT is different from settings.
 It is for clear taskbar.
 
-* bookmarks
+* bookmarks +
 Changed to save basename as title. Full path is not easily viewable.
 
-* window-move
+* window-move +
 Left it for window managers.
 
-* menu-customize
+* menu-customize +
 As the send to.
 
 * icon from arch official package
 
-* thumbs dir to `.cache'
+* thumbs dir to `.cache' +
 There is a application that use .cache/thumbnails to share icons.
 
-* move positon the `follow sym links'
+* move positon the `follow sym links' +
 I think it is important and space of under of sub menus is good for mouse pointer path.
 
-* key assign [a-z] to search
+* key assign [a-z] to search +
 Other filers have this. 
