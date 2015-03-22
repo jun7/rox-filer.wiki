@@ -1,3 +1,6 @@
+* Mnemonic support of the Bookmarks ([a-z]) +
+Also you can edit it because it is just `_'
+
 * Fix the skip of page down and up +
 Especially Page Up was totally random.
 
