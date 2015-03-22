@@ -2,7 +2,7 @@ Welcome to the rox-filer wiki!
 
 == Tips:
 
-Don't miss Ctrl + [0-1] then [0-1]. This quick bookmark is useful.
+Don't miss Ctrl + [0-1] and [0-1].
 
 To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just make `Apps' dir in `\~' and put them. +
 rox searches following dirs: ~/Apps:/usr/local/apps:/usr/apps
