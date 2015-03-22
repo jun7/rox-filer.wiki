@@ -46,7 +46,7 @@ As the send to. `.all' directory is for all types.
 
 * icon from arch official package
 
-* thumbs dir to `.cache' +
+* thumbs dir is moved to `.cache' +
 There is a application that use .cache/thumbnails to share icons.
 
 * move positon the `follow sym links' +
