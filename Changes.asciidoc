@@ -11,11 +11,12 @@ fixed.
 I don't want other filer's users looking down me. So now I have more bigger. +
 It is only shown when the size button is scrolled.
 
-* Size char at the size button.
+* Size char at the size button. +
+You can see current setting.
 
 * Display settings initial check.
 
-* save the auto of display_style
+* save the auto-size of display_style
 
 * huge icon 96 -> 128
 
@@ -23,12 +24,13 @@ It is only shown when the size button is scrolled.
 You can use your own icon at window.
 
 * make relative sym links from `realpath'
+It was broken.
 
 * titlebar's AT +
-Only show if AT is different from settings.
-It is for clear taskbar.
+Only shows if AT was different from settings.
+It is for clear taskbars.
 
-* bookmarks +
+* Bookmarks +
 Changed to save basename as title. Full path is not easily viewable.
 
 * window-move +
