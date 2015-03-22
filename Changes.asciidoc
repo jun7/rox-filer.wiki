@@ -1,3 +1,5 @@
+* Center click assign on the Size button to the auto-size and the Up button to Follow sym links
+
 * Mnemonic support of the Bookmarks ([a-z]) +
 Also you can edit it because it is just `_'
 
