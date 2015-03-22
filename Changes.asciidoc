@@ -1,5 +1,6 @@
 * Center click assign on the Size button to the auto-size and the Up button to Follow sym links +
 And back button (only one history) on the Bookmarks button.
+You can miss click the Home button Now.
 
 
 * Mnemonic support of the Bookmarks ([a-z]) +
