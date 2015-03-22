@@ -42,7 +42,7 @@ Changed to save basename as title. Full path is not easily viewable.
 Left it for window managers.
 
 * menu-customize +
-As the send to.
+As the send to. `.all' directory is for all types.
 
 * icon from arch official package
 
