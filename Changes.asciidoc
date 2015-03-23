@@ -1,7 +1,9 @@
+* Recently visited order. Removed the sort. 
+
 * Center click assign on the Size button to the auto-size and the Up button to Follow sym links +
 And back button (only one history) on the Bookmarks button.
 You can miss click the Home button Now.
-
+On the Home button, it is to open first bookmark.
 
 * Mnemonic support of the Bookmarks ([a-z]) +
 Also you can edit it because it is just `_'
