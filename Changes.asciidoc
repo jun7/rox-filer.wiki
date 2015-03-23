@@ -36,13 +36,13 @@ Only shows if AT was different from settings.
 It is for clear taskbars.
 
 * Bookmarks +
-Changed to save basename as title. Full path is not easily viewable.
+Changed to save basename as a title. Full path is not easily viewable.
 
 * window-move +
 Left it for window managers.
 
 * menu-customize +
-As the send to. `.all' directory is for all types.
+As the send to. And `.all' directory is for all types.
 
 * icon from arch official package
 
