@@ -1,4 +1,10 @@
-* Recently visited order. Removed the sort. 
+* Pointer warp in auto-move. +
+It is only activate when the option Override auto-re-size is On. It is good. trust me.
+
+* Right button assign on the Details button. +
+To Rotate Icons, with Sizes, Permissions, Types, Times. And Center button is to clear.
+
+* Recently visited order. Removed the sort. +
 
 * Center click assign on the Size button to the auto-size and the Up button to Follow sym links +
 And back button (only one history) on the Bookmarks button.
