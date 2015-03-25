@@ -2,6 +2,13 @@ Welcome to the rox-filer wiki!
 
 == Tips:
 
+In Linux Mint, To compile rox using `ROX-Filer/AppRun --compile', dependencys are
+autoconf,
+libc6-dev,
+libsm-dev,
+libgtk2.0-dev,
+libxml2-dev.
+
 To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just make `Apps' dir in `\~' and put them. +
 rox searches following dirs: ~/Apps:/usr/local/apps:/usr/apps
 
