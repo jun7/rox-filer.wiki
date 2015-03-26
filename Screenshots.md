@@ -8,7 +8,7 @@
 ## Easy Select (reg i)
 ![](http://homepage3.nifty.com/plain/gallery/rox-easys.png)
 
-## tweaks
+## etc
 ![](http://homepage3.nifty.com/plain/gallery/rox-recent.png)
 
 All list is here: [Changes](/jun7/rox-filer/wiki/Changes)
