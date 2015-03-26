@@ -5,7 +5,7 @@
 ![](http://homepage3.nifty.com/plain/gallery/rox-mnemonic.png)
 ![](http://homepage3.nifty.com/plain/gallery/rox-bookmarks.png)
 
-## Easy Search (reg i)
+## Easy Select (reg i)
 ![](http://homepage3.nifty.com/plain/gallery/rox-easys.png)
 
 ## Recently Visited
