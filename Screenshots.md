@@ -11,7 +11,7 @@
 ## tweaks
 ![](http://homepage3.nifty.com/plain/gallery/rox-recent.png)
 
-All list is here: [Changes](../Changes)
+All list is here: [Changes](/jun7/rox-filer/wiki/Changes)
 
 ## -
 ![](http://homepage3.nifty.com/plain/gallery/rox-ss-3.png)
