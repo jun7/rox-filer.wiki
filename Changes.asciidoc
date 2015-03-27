@@ -1,3 +1,5 @@
+* Transparent Icon View. +
+
 * Pointer warp in auto-move. +
 It is only activate when the option Override auto-re-size is On. It is good. trust me.
 
