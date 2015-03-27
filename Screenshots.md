@@ -8,6 +8,7 @@
 **OpenBox with Compton**
 
 ![](http://homepage3.nifty.com/plain/gallery/rox-alpha-normal.png)
+![](http://homepage3.nifty.com/plain/gallery/rox-alpha-black.png)
 
 ## HUGE Icons
 ![](http://homepage3.nifty.com/plain/gallery/rox-huge.png)
