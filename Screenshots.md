@@ -5,6 +5,10 @@
 
 ![](http://homepage3.nifty.com/plain/gallery/rox-alpha-mess.png)
 
+**OpenBox with Compton**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-alpha-normal.png)
+
 ## HUGE Icons
 ![](http://homepage3.nifty.com/plain/gallery/rox-huge.png)
 
