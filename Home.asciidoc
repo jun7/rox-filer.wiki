@@ -1,7 +1,7 @@
 Welcome to the rox-filer wiki!
 
 == Install:
-In Linux Mint, To compile rox by use of `ROX-Filer/AppRun --compile', dependencies are +
+In Linux Mint, To compile rox using `ROX-Filer/AppRun --compile', dependencies are +
 autoconf, +
 libc6-dev, +
 libsm-dev, +
