@@ -1,3 +1,10 @@
+## Transparent Icon View
+![](http://homepage3.nifty.com/plain/gallery/rox-alpha.png)
+
+**mess!**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-alpha-mess.png)
+
 ## HUGE Icons
 ![](http://homepage3.nifty.com/plain/gallery/rox-huge.png)
 
