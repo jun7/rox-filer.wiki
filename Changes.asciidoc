@@ -4,6 +4,8 @@ So even text changes bold, all data is not hide.
 Throw it to rox, we never re-size window.
 
 * Add Customize directory menu. +
+For example, how do you think putting du on right click menu. Yes you already can it by use of backspace and select dir, this is only a shortcut of it. +
+And Added key assign Shift + | (\) to access this and sendto menu.
 
 * Transparent Icon View. +
 
