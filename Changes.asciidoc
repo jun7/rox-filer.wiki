@@ -8,6 +8,7 @@ For example, how do you think putting du on right click menu. Yes you already ca
 And Added key assign Shift + | (\) to access this and sendto menu.
 
 * Transparent Icon View. +
+Totally useless, but fun.
 
 * Pointer warp in auto-move. +
 It is only activate when the option Override auto-re-size is On. It is good. trust me.
