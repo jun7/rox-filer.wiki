@@ -40,7 +40,7 @@ done
 ----
 <1> foobar is directory name
 
-== Copy and Paste:
+== Copy and Paste
 
 You can make your own Copy & Paste like this:
 
