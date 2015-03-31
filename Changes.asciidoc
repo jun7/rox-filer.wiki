@@ -1,3 +1,10 @@
+* More auto re-size. +
+The window will re-size when items add, rename, remove and item updated.
+So even text changes bold, all data is not hide.
+Throw it to rox, we never re-size window.
+
+* Add Customize directory menu. +
+
 * Transparent Icon View. +
 
 * Pointer warp in auto-move. +
