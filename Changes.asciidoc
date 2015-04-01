@@ -1,3 +1,8 @@
+* Text only toolbar. +
+
+* Font size small icon. +
+The size depends on font size. It needs reboot of rox. So close all rox.
+
 * More auto re-size. +
 The window will re-size when items add, rename, remove and item updated.
 So even text changes bold, all data is not hide.
