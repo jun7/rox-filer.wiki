@@ -1,5 +1,5 @@
 * Text only toolbar. +
-Some button names are changed. Because they same, wider. So I yet want new 4 chars name of hidden and select.
+Some button name are changed. Because they same, wider. So I yet want new 4 chars name of hidden and select.
 
 * Font size small icon. +
 The size depends on font size. It needs reboot of rox. So close all rox.
