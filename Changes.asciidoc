@@ -10,7 +10,7 @@ So even text changes bold, all data is not hide.
 Throw it to rox, we will never re-size windows. +
 And there are some changes of calculation of the re-size. 
 
-* Add Customize directory menu. +
+* Added Customize directory menu. +
 For example, how do you think putting du on right click menu. Yes you already can it by use of backspace and select dir, this is only a shortcut of it. +
 And Added key assign Shift + | (\) to access this and sendto menu.
 
