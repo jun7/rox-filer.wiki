@@ -1,7 +1,7 @@
 ## Tiny rox
 ![](http://homepage3.nifty.com/plain/gallery/rox-tiny.png)
 
-A toolbar option `Text only' and font size icons.
+New toolbar option `Text only' and font size icons.
 
 ## Transparent Icon View
 **OpenBox with Compton**
