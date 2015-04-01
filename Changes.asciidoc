@@ -18,7 +18,7 @@ And Added key assign Shift + | (\) to access this and sendto menu.
 Totally useless, but fun.
 
 * Pointer warp in auto-move. +
-It is only activate when the option Override auto-re-size is On. It is good. trust me. I've noticed that it is only active on OpenBox.
+It is only activate when the option Override auto-re-size is On. It is good. trust me. I've noticed that it is only active on OpenBox. No! I misunderstood it, probably it is virtual-box thing. may be.
 
 * Right button assign on the Details button. +
 To Rotate Icons, with Sizes, Permissions, Types, Times. And Center button is to clear.
