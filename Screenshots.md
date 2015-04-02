@@ -1,4 +1,5 @@
 ## Tiny rox
+![](http://homepage3.nifty.com/plain/gallery/rox-tiny2.png)
 ![](http://homepage3.nifty.com/plain/gallery/rox-tiny.png)
 
 New toolbar option `Text only' and font size icon. Font size icon needs reboot of rox.
