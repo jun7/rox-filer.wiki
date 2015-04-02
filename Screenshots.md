@@ -37,7 +37,6 @@ All list is here: [Changes](/jun7/rox-filer/wiki/Changes)
 ![](http://homepage3.nifty.com/plain/gallery/rox-ss-2.png)
 ![](http://homepage3.nifty.com/plain/gallery/rox-ss.png)
 ![](http://homepage3.nifty.com/plain/gallery/rox-fuge-icons.png)
-![](http://homepage3.nifty.com/plain/gallery/rox-3types.png)
 
 rox is cute!
 
