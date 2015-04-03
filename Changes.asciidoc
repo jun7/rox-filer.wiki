@@ -1,3 +1,9 @@
+* Real-time set size of Display settings +
+Yes more auto size is some time not good. Then set size. It is now immediately applied without reopen.
+
+* More user.label +
+user.label support of dir background color.
+
 * Text only toolbar. +
 Some button name are changed. Because they same, wider.
 
