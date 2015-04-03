@@ -1,3 +1,6 @@
+## user.label influences dir color
+![](http://homepage3.nifty.com/plain/gallery/rox-label.png)
+
 ## Tiny rox
 ![](http://homepage3.nifty.com/plain/gallery/rox-tiny2.png)
 ![](http://homepage3.nifty.com/plain/gallery/rox-tiny.png)
