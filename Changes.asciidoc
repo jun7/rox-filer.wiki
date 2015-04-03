@@ -1,5 +1,5 @@
 * Real-time set size of Display settings +
-Yes more auto size is some time not good. Then set size. It is now immediately applied without reopen.
+Yes the More auto size is some time not good. Then set size. It is now immediately applied without reopen.
 
 * More user.label +
 user.label support of dir background color.
