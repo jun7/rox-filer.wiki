@@ -1,4 +1,7 @@
-## user.label influences dir color
+## user.label border color
+![](http://homepage3.nifty.com/plain/gallery/rox-border.png)
+
+## user.label influences dir color (killed!)
 ![](http://homepage3.nifty.com/plain/gallery/rox-label.png)
 
 ## Tiny rox
