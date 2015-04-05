@@ -3,6 +3,7 @@ Yes, the More auto size is some time not good. Then set size. It is now immediat
 
 * More user.label +
 user.label support of dir background color.
+And display.
 
 * Text only toolbar. +
 Some button name are changed. Because they same, wider.
