@@ -1,8 +1,8 @@
+## Display of user.label
+![](http://homepage3.nifty.com/plain/gallery/rox-label2.png)
+
 ## user.label border color
 ![](http://homepage3.nifty.com/plain/gallery/rox-border.png)
-
-## user.label influences dir color (killed!)
-![](http://homepage3.nifty.com/plain/gallery/rox-label.png)
 
 ## Tiny rox
 ![](http://homepage3.nifty.com/plain/gallery/rox-tiny2.png)
