@@ -16,8 +16,6 @@
 
 ![](http://homepage3.nifty.com/plain/gallery/rox-window-icon-gnome.png)
 
-So if you loved .config then make it yellow!
-
 ## Display of user.label
 ![](http://homepage3.nifty.com/plain/gallery/rox-label2.png)
 
