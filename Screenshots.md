@@ -12,10 +12,6 @@
 
 ![](http://homepage3.nifty.com/plain/gallery/rox-window-icon-tint2.png)
 
-**Even GNOME! ...**
-
-![](http://homepage3.nifty.com/plain/gallery/rox-window-icon-gnome.png)
-
 ## Display of user.label
 ![](http://homepage3.nifty.com/plain/gallery/rox-label2.png)
 
