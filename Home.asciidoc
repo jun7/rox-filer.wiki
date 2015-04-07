@@ -20,6 +20,7 @@ https://github.com/jun7/rox-filer/blob/master/PKGBUILD
 
 To use MIME Editor, Thumbs and VideoThumbnail, 0Install is not necessary. Just make `Apps' dir in `\~' and put them. +
 rox searches following dirs: ~/Apps:/usr/local/apps:/usr/apps
+And dependencies are pygtk, rox-lib, shared-mime-info.
 
 To use Thumbs and VideoThumbnail, `Look Inside' and open `AppRun' `Open As Text' and rename the `python' of the first line to `python2'. +
 Thumbs and Video Thumbnail are here: http://www.kerofin.demon.co.uk/rox/utils.html
