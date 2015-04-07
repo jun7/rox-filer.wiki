@@ -1,3 +1,22 @@
+## Window icon
+
+**KDE**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-window-icon.png)
+
+**Cairo-Dock**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-window-icon-cairo.png)
+
+**tint2**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-window-icon-tint2.png)
+
+**Even GNOME! ...**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-window-icon-gnome.png)
+
+
 ## Display of user.label
 ![](http://homepage3.nifty.com/plain/gallery/rox-label2.png)
 
