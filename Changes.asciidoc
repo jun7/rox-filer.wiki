@@ -19,7 +19,7 @@ Some button name are changed. Because they same, wider.
 The size depends on font size. It needs reboot of rox. So close all rox.
 
 * More auto re-size. +
-The window will re-size when items add, rename, remove and item updated.
+The window will re-size when items added, rename, remove and item updated.
 So even text changes bold, all data is not hide.
 Throw it to rox, we will never re-size windows. +
 And there are some changes of calculation of the re-size. 
