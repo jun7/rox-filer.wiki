@@ -1,3 +1,10 @@
+* User icon of dir on window. +
+Then also on taskbar or dock.
+
+* Shift arrow key and Ctrl arrow key On the icon view.
+
+* Scroll speed down 1/2 > 1/6
+
 * Real-time set size of Display settings +
 Yes, the More auto size is some time not good. Then set size. It is now immediately applied without reopen.
 
