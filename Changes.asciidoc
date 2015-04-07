@@ -1,5 +1,5 @@
-* User icon of dir on window. +
-Then also on taskbar or dock.
+* User icon of dir on windows. +
+Then also on taskbars or docks.
 
 * Shift arrow key and Ctrl arrow key On the icon view.
 
