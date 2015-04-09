@@ -1,5 +1,6 @@
 * Added the option fast width calc. +
-Pango is rich then slow. Most case is simple. It needs only char width * num. 3-5 x faster!
+Pango is rich then slow. Most case is simple. It needs only char width * num. 3-5 x faster! +
+And also removed the freeze time of image loading.
 
 * User icon of dir on windows. +
 Then also on taskbars or docks.
