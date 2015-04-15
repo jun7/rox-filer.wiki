@@ -10,7 +10,8 @@ Then also on taskbars or docks.
 * Scroll speed down 1/2 > 1/6
 
 * Real-time set size of Display settings +
-Yes, the More auto size is some time not good. Then set size. It is now immediately applied without reopen.
+Yes, the More auto re-size(see below) is some time not good. Then set size. It is now immediately applied without reopen.
+Also, If you change size of window manually then the More auto re-size will be omitted.
 
 * More user.label +
 user.label support of dir background color.
