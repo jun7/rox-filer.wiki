@@ -50,7 +50,9 @@ You can miss click the Home button Now.
 On the Home button, it is to open first bookmark.
 
 * Mnemonic support of the Bookmarks ([a-z]) +
-Also you can edit it because it is just `_'
+Also you can edit it because it is just `_' +
+And send to.
+
 
 * Fix the skip of page down and up +
 Especially Page Up was totally random.
