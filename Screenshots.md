@@ -30,6 +30,10 @@ New toolbar option `Text only' and font size icon. Font size icon needs reboot o
 ![](http://homepage3.nifty.com/plain/gallery/rox-alpha-normal.png)
 ![](http://homepage3.nifty.com/plain/gallery/rox-alpha-black.png)
 
+**KDE**
+
+![](http://homepage3.nifty.com/plain/gallery/rox-kde.png)
+
 **Gnome**
 
 ![](http://homepage3.nifty.com/plain/gallery/rox-alpha.png)
