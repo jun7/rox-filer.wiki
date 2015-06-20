@@ -1,12 +1,12 @@
 * Temp filter. +
-Assigned A-Z. And you can use it with easy select by use of tab and a-z.
+Assigned A-Z. And we can use it with easy select by use of tab and a-z.
 
-* Added a option fast width calc. +
+* Added a option 'fast width calc'. +
 Pango is rich then slow. Most case is simple. It needs only char width * num. 3-5 x faster! +
-And also removed the freeze time of image loading.
+And also removed the freeze time of loading images.
 
-* User icon of dir on windows. +
-Then also on taskbars or docks.
+* Set DirIcon as windows icon. +
+Then also shown on taskbars or docks.
 
 * Shift arrow key and Ctrl arrow key On the icon view.
 
