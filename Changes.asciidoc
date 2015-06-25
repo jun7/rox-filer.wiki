@@ -1,12 +1,12 @@
-* Temp filter. +
+* Temp Filter. +
 Assigned A-Z. And we can use it with easy select by use of tab and a-z.
 
-* Added a option 'fast width calc'. +
+* An option 'Fast Width Calc'. +
 Pango is rich then slow. Most case is simple. It needs only char width * num. 3-5 x faster! +
-And also removed the freeze time of loading images.
+And also removed the freeze time of the loading images.
 
 * Set DirIcon as windows icon. +
-Then also shown on taskbars or docks.
+Then also it shown on taskbars or docks.
 
 * Shift arrow key and Ctrl arrow key On the icon view.
 
@@ -18,7 +18,7 @@ Also, If you changed size of window manually then the More auto re-size will be 
 
 * More user.label +
 user.label support of dir background color.
-And display.
+And changed display.
 
 * Text only toolbar. +
 Some button name are changed. Because they same, wider.
@@ -28,27 +28,28 @@ The size depends on font size. It needs reboot of rox. So close all rox.
 
 * More auto re-size. +
 The window will re-size when items added, rename, remove and item updated.
-So even text changes bold, all data is not hide.
+So even a text changes bold, all data is not hide.
 Throw it to rox, we will never re-size windows. +
 And there are some changes of calculation of the re-size. 
 
-* Added Customize directory menu. +
+* Added a menu 'Customize Directory'. +
 For example, how do you think putting du on right click menu. Yes you already can it by use of backspace and select dir, this is only a shortcut of it. +
 And Added key assign Shift + | (\) to access this and sendto menu.
 
 * Transparent Icon View. +
 Totally useless, but fun.
 
-* Pointer warp in auto-move. +
+* Pointer warp in the auto-move. +
 It is only activate when the option Override auto-re-size is On. It is good. trust me. I've noticed that it is only active on OpenBox. No! I misunderstood it, probably it is virtual-box thing. may be.
 
 * Right button assign on the Details button. +
-To Rotate Icons, with Sizes, Permissions, Types, Times. And Center button is to clear.
+To rotate Icons, with Sizes, Permissions, Types and Times. And Center button is to clear.
 
-* Recently visited order. Removed the sort. +
+* Recently visited order. +
+Removed the sort.
 
-* Center click assign on the Size button to the auto-size and the Up button to Follow sym links +
-And back button (only one history) on the Bookmarks button.
+* Center click assign on the Size button to the auto-size and on the Up button to Follow sym links +
+And history back (only one history) on the Bookmarks button.
 You can miss click the Home button Now.
 On the Home button, it is to open first bookmark.
 
@@ -71,10 +72,12 @@ It is only shown when the size button is scrolled.
 You can see current setting.
 
 * Display settings initial check.
+If you had checked only the Position and saved, then the window will open with only checked the Position.
 
 * save the auto-size of display_style
+It was small, large and huge. Now small, large, huge and 'Auto'.
 
-* huge icon 96 -> 128
+* huge icon size 96 -> 128
 
 * use system `rox' icon +
 You can use your own icon at window.
@@ -90,17 +93,17 @@ It is for clear taskbars.
 Changed to save basename as a title. Full path is not easily viewable.
 
 * window-move +
-Left it for window managers.
+added an option Left it for window managers.
 
 * menu-customize +
 As the send to. And `.all' directory is for all types.
 
-* icon from arch official package
+* application icon from arch official package
 
 * thumbs dir is moved to `.cache' +
 There is a application that use .cache/thumbnails to share icons.
 
-* move positon the `follow sym links' +
+* move positon of the `follow sym links' +
 I think it is important and space of under of sub menus is good for mouse pointer path.
 
 * key assign [a-z] to search +
