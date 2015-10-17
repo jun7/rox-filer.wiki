@@ -108,3 +108,6 @@ I think it is important and space of under of sub menus is good for mouse pointe
 
 * key assign [a-z] to search +
 Other filers have this. 
+
+* etc
+There are more changes forgot because of random commit. I regret that now.
