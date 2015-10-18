@@ -31,7 +31,6 @@ Send to is not directory. So if you went to send to directory, put sh file like 
 
 .foobar.sh
 ----
-#/bin/sh
 for arg in "$@"
 do
   mv "${arg}" ~/foobar/ //<1>
@@ -45,7 +44,6 @@ You can make your own Copy & Paste like this:
 
 .MakeList.sh
 ----
-#/bin/sh
 for arg in "$@"
 do
   echo "${arg}" 
@@ -54,7 +52,6 @@ done > ~/Desktop/FileList
 
 .PasteFromList.sh
 ----
-#/bin/sh
 cat ~/Desktop/FileList | xargs cp -r -t "$1"
 ----
 
@@ -64,7 +61,6 @@ Also:
 
 .MoveListedFiles.sh
 ----
-#/bin/sh
 cat ~/Desktop/FileList | xargs mv -t "$1"
 cat /dev/null > ~/Desktop/FileList
 ----
