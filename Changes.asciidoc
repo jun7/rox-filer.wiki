@@ -110,4 +110,4 @@ I think it is important and space of under of sub menus is good for mouse pointe
 Other filers have this. 
 
 * etc +
-There are more changes forgot because of random commit. I regret that now.
+There are more changes forgotten because of random commit. I regret that now.
