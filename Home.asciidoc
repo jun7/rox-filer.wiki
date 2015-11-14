@@ -73,3 +73,51 @@ do
 done >> ~/Desktop/FileList
 ----
 
+== etc
+
+==== Make Dir Icons
+for images dirs
+
+.MakeDirIcons.sh
+----
+cd "$@"
+for arg in *
+do
+  if [ ! -e  "$arg/.DirIcon" ]; then
+    ls -v "$arg/" | head -n 1 | xargs -I {} convert -thumbnail 128x128 "$arg/{}" png:"$arg/.DirIcon"
+  fi
+done
+----
+this needs convert
+
+.RmDirIcons.sh
+----
+cd "$@"
+for arg in *
+do
+ rm "$arg/.DirIcon"
+done
+----
+
+==== DU
+._du.sh
+----
+exec roxterm -T "du -d 1 $@" -e bash -c "du -d 1 -h -a \"$@\"/ | sort -h ; bash"
+----
+
+==== Search Text
+Shift + \ is usefull to use this
+
+.'.'search
+----
+read INPUT
+find -type f -name "$1" | xargs grep -i "$INPUT" | less -i
+----
+._search
+----
+exec roxterm -T "find * $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*\""
+----
+._c_and_h_search
+----
+exec roxterm -T "find [ch] $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*.[ch]\""
+----
