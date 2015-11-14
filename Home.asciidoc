@@ -73,7 +73,8 @@ do
 done >> ~/Desktop/FileList
 ----
 
-== etc
+== etc for .inode of SendTo
+tip: In the SendTo we can use directorys.
 
 ==== Make Dir Icons
 for images dirs
