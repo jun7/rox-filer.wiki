@@ -118,7 +118,3 @@ find -type f -name "$1" | xargs grep -i "$INPUT" | less -i
 ----
 exec roxterm -T "find * $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*\""
 ----
-._c\__and__h__search
-----
-exec roxterm -T "find [ch] $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*.[ch]\""
-----
