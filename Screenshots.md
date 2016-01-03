@@ -1,3 +1,5 @@
+I lost homepage now, so images are dead.
+
 ## Window icon
 
 **KDE**
