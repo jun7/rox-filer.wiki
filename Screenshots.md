@@ -2,7 +2,7 @@
 
 ![](img/windowicon.png)
 
-## user.label
+## user.label (Extended attributes)
 
 ![](img/label.png)
 
