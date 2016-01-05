@@ -2,9 +2,7 @@ I lost homepage now, so images are dead.
 
 ## Window icon
 
-**KDE**
-
-![](http://homepage3.nifty.com/plain/gallery/rox-window-icon.png)
+![](img/windowicon.png)
 
 **Cairo-Dock**
 
