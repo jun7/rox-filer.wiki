@@ -2,7 +2,7 @@ I lost homepage now, so images are dead.
 
 ## Window icon
 
-![](img/windowicon.png)
+![](windowicon.png)
 
 **Cairo-Dock**
 
