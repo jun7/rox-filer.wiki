@@ -1,3 +1,6 @@
+* Max length of Wrapped and Details. +
+long file names annoy us.
+
 * Temp Filter. +
 Assigned A-Z. And we can use it with easy select by use of tab and a-z.
 
