@@ -1,3 +1,6 @@
+* Rocker Jesture on the Icon View. +
+Press left button and then right button, current dir will move up parent dir.
+
 * Max length of Wrapped and Details. +
 long file names annoy us.
 
