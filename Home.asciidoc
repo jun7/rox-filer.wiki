@@ -101,6 +101,8 @@ done
 ----
 
 ==== DU
+tip: If you add '\_' to file name, then the char after '_' will be an access key.
+
 ._du.sh
 ----
 exec roxterm -T "du -d 1 $@" -e bash -c "du -d 1 -h -a \"$@\"/ | sort -h ; bash"
