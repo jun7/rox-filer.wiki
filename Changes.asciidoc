@@ -1,3 +1,6 @@
+* Auto scroll. +
+When the Icons view is resized, scroll position wills keep current rate.
+
 * Parent Display Settings. +
 The path will be saved as parent/*.
 
