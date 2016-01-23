@@ -1,3 +1,6 @@
+* Optimize. +
+Load first created thumbs and dont show progress bar. so directorys already created thumbs will show without blinks.
+
 * Auto scroll. +
 When the Icons view is resized, scroll position wills keep current rate.
 
