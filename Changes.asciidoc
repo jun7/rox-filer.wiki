@@ -1,3 +1,9 @@
+* Purge time of memory cache of thumbs. +
+was 1200sec. now 1 - 999999sec.
+
+* Large thumb disk cache. +
+rox saved thumb filse as normal size. now we can choose the size from normal 128px, large 256px and huge 512px.
+
 * Optimize. +
 Load first created thumbs and dont show progress bar. so directorys already created thumbs will show without blinks.
 
