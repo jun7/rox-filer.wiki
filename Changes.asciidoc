@@ -5,7 +5,7 @@ was 1200sec. now 1 - 999999sec.
 rox had save thumb filse as normal size. now we can choose the size from normal 128px, large 256px and huge 512px.
 
 * Optimize. +
-Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without scrollbars.
+Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars.
 
 * Auto scroll. +
 When the Icons view is resized, scroll position wills keep current rate.
