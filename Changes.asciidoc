@@ -3,6 +3,8 @@ for wide monitors.
 
 * Changed Details in Huge Icons Mode to show below of icons. +
 
+* Larger rename dialog. +
+
 * An option Purge time of memory cache of thumbs. +
 was 1200sec. now 1 - 999999sec.
 
@@ -10,7 +12,8 @@ was 1200sec. now 1 - 999999sec.
 rox had save thumb filse as normal size. now we can choose the size from normal 128px, large 256px and huge 512px.
 
 * Optimize. +
-Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars.
+Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars. +
+And optimized load process e.g. Changed GList to GQueue that using append too many.
 
 * Auto scroll. +
 When the Icons view is resized, scroll position wills keep current rate.
