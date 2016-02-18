@@ -1,6 +1,8 @@
 * An option largest window width. +
 for wide monitors.
 
+* Changed Details in Huge Icons Mode to show below of icons. +
+
 * An option Purge time of memory cache of thumbs. +
 was 1200sec. now 1 - 999999sec.
 
