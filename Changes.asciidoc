@@ -1,5 +1,5 @@
 * An option largest window width. +
-for wide monitor.
+for wide monitors.
 
 * An option Purge time of memory cache of thumbs. +
 was 1200sec. now 1 - 999999sec.
