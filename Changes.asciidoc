@@ -13,7 +13,7 @@ rox had save thumb filse as normal size. now we can choose the size from normal 
 
 * Optimize. +
 Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars. +
-And optimized load process e.g. Changed GList to GQueue that using append too many.
+And optimized load process e.g. changed GList to GQueue that using append too many.
 
 * Auto scroll. +
 When the Icons view is resized, scroll position wills keep current rate.
