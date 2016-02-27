@@ -3,7 +3,7 @@
 * An option largest window width. +
 for wide monitors.
 
-* Changed Details in Huge Icons Mode to show below of icons. +
+* Changed the Details in Huge Icons Mode to show below of icons. +
 
 * Larger rename dialog. +
 
