@@ -99,7 +99,7 @@ Especially Page Up was totally random.
 * User icons on sym paths. +
 fixed.
 
-* 512pix icon +
+* 1024pix icon +
 I don't want other filer's users looking down me. So now I have more bigger. +
 It is only shown when the size button is scrolled.
 
@@ -113,6 +113,7 @@ If you had checked only the Position and saved, then the window will open with o
 It was small, large and huge. Now small, large, huge and 'Auto'.
 
 * huge icon size 96 -> 128
+And new display option of it.
 
 * use system `rox' icon +
 You can use your own icon at window.
