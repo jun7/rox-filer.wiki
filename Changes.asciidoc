@@ -8,7 +8,8 @@ for wide monitors.
 * Larger rename dialog. +
 
 * An option Purge time of memory cache of thumbs. +
-was 1200sec. now 0 - 999999sec.
+was 1200sec. now 0 - 999999sec. +
+If you have SSD, using 0sec is recommended.
 
 * Large thumb disk cache. +
 rox had save thumb filse as normal size. now we can choose the size from normal 128px, large 256px and huge 512px.
