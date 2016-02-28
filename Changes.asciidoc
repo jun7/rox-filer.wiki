@@ -143,7 +143,7 @@ There is a application that use .cache/thumbnails to share icons.
 I think it is important and space of under of sub menus is good for mouse pointer path.
 
 * key assign [a-z] to search +
-Other filers have this. 
+Other filers have this. Yes! I fail to notice '/'.
 
 * etc +
 There are more changes forgotten because of random commit. I regret that now.
