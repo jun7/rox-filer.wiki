@@ -12,7 +12,8 @@ was 1200sec. now 0 - 999999sec. +
 If you have SSD, using 0sec is recommended.
 
 * Large thumb disk cache. +
-rox had save thumb filse as normal size. now we can choose the size from normal 128px, large 256px and huge 512px.
+rox had save thumb filse as normal size. now we can choose the size from small 64px, normal 128px, large 256px and huge 512px. +
+And an option default huge icons size.
 
 * Optimize. +
 Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars. +
