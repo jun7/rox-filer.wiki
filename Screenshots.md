@@ -1,3 +1,6 @@
+## Dir thumbs
+![](img/dirthumb.png)
+
 ## HUGE Icons
 ![](img/hugeicons2.png)
 ![](img/hugeicons.png)
