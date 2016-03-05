@@ -1,5 +1,5 @@
 * Dir thumbs option +
-Now, we don't have to use .DirIcons as thumbs.
+Now, we don't have to use .DirIcons as thumbs. +
 
 * Seq number of new files and dirs +
 
