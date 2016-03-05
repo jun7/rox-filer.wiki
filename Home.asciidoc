@@ -76,6 +76,7 @@ tip: In the SendTo we can use directorys.
 
 ==== Make Dir Icons
 for images dirs
+! this is out of date. There is dir thumbs option now. Use it instead of this.
 
 .MakeDirIcons.sh
 ----
