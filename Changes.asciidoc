@@ -1,3 +1,6 @@
+* Dir thumbs +
+Now, we don't have to use .DirIcons as thumbs.
+
 * Seq number of new files and dirs +
 
 * An option largest window width. +
