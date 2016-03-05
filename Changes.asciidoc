@@ -1,17 +1,31 @@
+* Seq number of new files and dirs +
+
+* An option largest window width. +
+for wide monitors.
+
+* Changed the Details in Huge Icons Mode to show below of icons. +
+
+* Larger rename dialog. +
+
 * An option Purge time of memory cache of thumbs. +
-was 1200sec. now 1 - 999999sec.
+was 1200sec. now 0 - 999999sec. +
+If you have SSD, using 0sec is recommended.
 
 * Large thumb disk cache. +
-rox had save thumb filse as normal size. now we can choose the size from normal 128px, large 256px and huge 512px.
+rox had save thumb filse as normal size. now we can choose the size from small 64px, normal 128px, large 256px and huge 512px. +
+And an option default huge icons size.
 
 * Optimize. +
-Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars.
+Load first created thumbs and don't show progress bar. so directorys already created thumbs will show without progress bars. +
+And optimized load process e.g. changed GList to GQueue that using append too many.
 
 * Auto scroll. +
 When the Icons view is resized, scroll position wills keep current rate.
 
 * Parent Display Settings. +
-The path will be saved as parent/*.
+The path will be saved as parent/*. +
+tip: Don't set this to root dir as default settings because that kills temporary changes.
+This feature doesn't solve anything. Using this as only addition is good.
 
 * Rocker Jesture on the Icon View. +
 Press left button and then right button, current dir will move up to parent dir. +
@@ -86,7 +100,7 @@ Especially Page Up was totally random.
 * User icons on sym paths. +
 fixed.
 
-* 512pix icon +
+* 1024pix icon +
 I don't want other filer's users looking down me. So now I have more bigger. +
 It is only shown when the size button is scrolled.
 
@@ -100,6 +114,7 @@ If you had checked only the Position and saved, then the window will open with o
 It was small, large and huge. Now small, large, huge and 'Auto'.
 
 * huge icon size 96 -> 128
+And new display option of it.
 
 * use system `rox' icon +
 You can use your own icon at window.
@@ -129,7 +144,7 @@ There is a application that use .cache/thumbnails to share icons.
 I think it is important and space of under of sub menus is good for mouse pointer path.
 
 * key assign [a-z] to search +
-Other filers have this. 
+Other filers have this. Yes! I fail to notice '/'.
 
 * etc +
 There are more changes forgotten because of random commit. I regret that now.
