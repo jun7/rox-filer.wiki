@@ -1,3 +1,6 @@
+* Resize when thumb progress bar shows +
+unexpected good +
+
 * Dir thumbs option +
 Now, we don't have to use .DirIcons as thumbs. +
 
