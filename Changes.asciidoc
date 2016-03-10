@@ -1,3 +1,6 @@
+* Centre button assign to the scan button +
+to recreate thumbs +
+
 * Resize when thumb progress bar shows +
 unexpected good +
 
