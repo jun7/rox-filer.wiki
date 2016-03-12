@@ -1,3 +1,8 @@
+* Jpeg option for thumb cache +
+png is super heavy. In a test case, size is 40M -> 6M, generating speed 20sec -> 5sec +
+This keeps extension '.png' ;P
+And this lacks uri data. So maintenance progs will fail.
+
 * Centre button assign to the scan button +
 to recreate thumbs +
 
