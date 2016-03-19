@@ -1,3 +1,6 @@
+* Sort Order +
+atime and ctime +
+
 * Jpeg option for thumb cache +
 png is super heavy. In a test case, size is 40M -> 6M, generating speed 20sec -> 5sec +
 This keeps extension '.png' ;P +
