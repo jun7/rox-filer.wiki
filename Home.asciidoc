@@ -72,7 +72,7 @@ done >> ~/Desktop/FileList
 ----
 
 == etc for .inode of the SendTo
-tip: In the SendTo we can use directorys.
+tip: In the SendTo we can use directories.
 
 ==== Make Dir Icons
 ! This is out of date. There is dir thumbs option now. Use it instead of this.
