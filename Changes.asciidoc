@@ -1,3 +1,5 @@
+* Current sort type check on the display menu +
+
 * Poiter warp on window shrink on mouse event +
 unexpected good +
 It was only for keyboard event.
