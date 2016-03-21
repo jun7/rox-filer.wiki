@@ -118,3 +118,17 @@ find -type f -name "$1" | xargs grep -i "$INPUT" | less -i
 ----
 exec roxterm -T "find * $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*\""
 ----
+
+== MIME-types:
+~/.config/rox.sourceforge.net/MIME-types +
+
+My settings for exsample.
+
+==== Images with feh
+.image
+----
+tdir=`dirname "$@"`
+bname=`basename "$@"`
+allf=`[[ "$bname" =~ ^\. ]] && echo "a"`
+eval feh --start-at \"\$@\" `ls -vp$allf "$tdir/" | grep -v / | sed "s#.*#\"\\$tdir/&\" #"` --keep-zoom-vp
+----
