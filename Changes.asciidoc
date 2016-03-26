@@ -1,3 +1,6 @@
+* Multi Thread +
+May be fast. It is at first loading.
+
 * Current sort type check on the display menu +
 
 * Poiter warp on window shrink on mouse event +
