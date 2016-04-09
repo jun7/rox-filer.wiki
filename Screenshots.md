@@ -23,6 +23,10 @@ New toolbar option `Text only' and font size icon. Font size icon needs reboot o
 ## Transparent Icon View
 ![](img/transparent.png)
 
+Panel
+
+![](img/panel.png)
+
 
 All list is here: [Changes](/jun7/rox-filer/wiki/Changes)
 
