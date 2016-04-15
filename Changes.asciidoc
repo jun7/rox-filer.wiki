@@ -21,7 +21,7 @@ png is super heavy. In a test case, size is 40M -> 6M, generating speed 20sec ->
 This keeps extension '.png' ;P +
 And this lacks uri data. So maintenance progs will fail.
 
-* Centre button assign to the scan button +
+* Middle button assign to the scan button +
 to recreate thumbs +
 
 * Resize when thumb progress bar shows +
@@ -111,12 +111,12 @@ Totally useless, but fun.
 It is only activate when the option Override auto-re-size is On. It is good. trust me. I've noticed that it is only active on OpenBox. No! I misunderstood it, probably it is virtual-box thing. may be.
 
 * Right button assign on the Details button. +
-To rotate Icons, with Sizes, Permissions, Types and Times. And Center button is to clear.
+To rotate Icons, with Sizes, Permissions, Types and Times. And Middle button is to clear.
 
 * Recently visited order. +
 Removed the sort.
 
-* Center click assign on the Size button to the auto-size and on the Up button to Follow sym links +
+* Middle click assign on the Size button to the auto-size and on the Up button to Follow sym links +
 And history back (only one history) on the Bookmarks button.
 You can miss click the Home button Now.
 On the Home button, it is to open first bookmark.
