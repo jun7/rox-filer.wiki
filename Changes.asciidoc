@@ -8,9 +8,9 @@ May be fast. It is at first loading.
 
 * Current sort type check on the display menu +
 
-* Poiter warp on window shrink on mouse event +
+* Pointer warp on window shrink on mouse event +
 unexpected good +
-It was only for keyboard event.
+It was only on keyboard event.
 Rocker jesture with pointer warp is really good!
 
 * Sort Order +
