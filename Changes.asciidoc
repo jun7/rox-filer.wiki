@@ -1,3 +1,5 @@
+* Change collate key to treat the dot(.) as a special. +
+
 * Draggable toolbar +
 Left: move, Middle: auto resize, Right: resize.
 
