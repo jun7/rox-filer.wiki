@@ -1,3 +1,6 @@
+* Alt + Left button support of tool button +
+It was only directory.
+
 * Change collate key to treat the dot(.) as a special. +
 This even reduces mamory usage. 220 -> 136
 And bit faster may be.
