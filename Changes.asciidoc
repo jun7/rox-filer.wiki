@@ -1,4 +1,4 @@
-* Alt + Left button support of tool button +
+* Alt + Left button support of the tool buttons +
 It was only for files and dirs.
 
 * Change collate key to treat the dot(.) as a special. +
