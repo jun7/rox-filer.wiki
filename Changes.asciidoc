@@ -1,4 +1,6 @@
 * Change collate key to treat the dot(.) as a special. +
+This even reduces mamory usage. 220 -> 136
+And bit faster may be.
 
 * Draggable toolbar +
 Left: move, Middle: auto resize, Right: resize.
