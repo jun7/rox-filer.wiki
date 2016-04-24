@@ -1,3 +1,7 @@
+* An option Linked Window +
+Like the column view of Finder of OSX but columns are windows in this.
+Assigned middle click of dirs to toggled into the mode Window Link.
+
 * Alt + Left button support of the tool buttons +
 It was only for files and dirs.
 
