@@ -1,3 +1,6 @@
+* Key assign Shift Enter to switch Temp Filter from Reg Select +
+Useful!!
+
 * An option Linked Window +
 Like the column view of Finder of OSX but columns are windows in this.
 Assigned middle click of dirs to toggled into the mode Window Link.
