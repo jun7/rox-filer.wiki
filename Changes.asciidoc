@@ -17,6 +17,9 @@ Left: move, Middle: auto resize, Right: resize.
 
 * Transparent panels +
 
+* Multi process +
+An option max procs for generating thumbs.
+
 * Multi Thread +
 May be fast. It is at first loading.
 
