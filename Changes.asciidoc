@@ -8,7 +8,7 @@ Assigned middle click of dirs to toggled into the mode Window Link.
 * Alt + Left button support of the tool buttons +
 It was only for files and dirs.
 
-* Change collate key to treat the dot(.) as a special. +
+* Changed collate key to treat the dot(.) as a special. +
 This even reduces mamory usage. 220 -> 136
 And bit faster may be.
 
