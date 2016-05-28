@@ -189,9 +189,6 @@ As the send to. And `.all' directory is for all types.
 * thumbs dir is moved to `.cache' +
 There is a application that use .cache/thumbnails to share icons.
 
-* move positon of the `follow sym links' +
-I think it is important and space of under of sub menus is good for mouse pointer path.
-
 * key assign [a-z] to search +
 Other filers have this. Yes! I fail to notice '/'.
 
