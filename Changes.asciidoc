@@ -1,3 +1,9 @@
+* Max log size +
+100 per an action. It was very heavy.
+
+* Smaller dragging area +
+It lapped over even margin spaces.
+
 * Key assign Shift Enter to switch Temp Filter from Reg Select +
 Useful!!
 
