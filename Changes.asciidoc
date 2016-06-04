@@ -1,4 +1,4 @@
-* Add force option to copy and move
+* Force option to copy and move
 
 * Max log size +
 100 per an action. It was very heavy.
