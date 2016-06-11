@@ -1,5 +1,5 @@
 * double click and scroll assign on free space of the toolbar +
-scroll: move window link dir, left: enter cursor item, right: up.
+scroll: move window link dir, left: open cursor item, right: up.
 
 * Force option to copy and move
 
