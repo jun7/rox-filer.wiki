@@ -1,3 +1,6 @@
+* Added a Sym link option using sympath +
+default is realpath -> realpath. option: realpath -> sympath
+
 * double click and scroll assign on free space of the toolbar +
 scroll: move window link dir, left: open cursor item, right: up.
 
