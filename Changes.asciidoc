@@ -17,7 +17,7 @@ It lapped over even margin spaces.
 Useful!!
 
 * Linked Window +
-Middle-click a folder item icon to browse the folder in a new browser window, https://github.com/jun7/rox-filer/wiki/Screenshots#linked-windows[>screen shot]. You can repeat similar steps in the Linked Window. You can middle-click the underlined folder item to enter the folder. Linked Windows can also be established https://github.com/jun7/rox-filer/wiki/Changes[from the toolbar].
+Middle-click a folder item icon to browse the folder in a new browser window, https://github.com/jun7/rox-filer/wiki/Screenshots#linked-windows[>screen shot], which snaps to the right edge of the current window. You can middle-click the underlined folder item to enter the folder. Switching window focus to the Linked Window breaks the link. Linked Windows can also be established https://github.com/jun7/rox-filer/wiki/Changes[from the toolbar].
 Linked Windows are inspired by the OSX Finder column view feature.
 
 * Alt + Left button support of the tool buttons +
