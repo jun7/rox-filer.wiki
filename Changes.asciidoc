@@ -1,8 +1,9 @@
 * Added a Sym link option using sympath +
 default is realpath -> realpath. option: realpath -> sympath
 
-* double click and scroll assign on free space of the toolbar +
-scroll: move window link dir, left: open cursor item, right: up.
+* Linked Window from the Tool Bar +
+You can quickly establish and navigate Linked Windows from the tool bar, https://github.com/jun7/rox-filer/wiki/Screenshots#linked-windows[>screen shot]. Place the mouse pointer over any free space in the tool bar, then roll the mouse wheel to open a Linked Window for the underlined folder item. Keep rolling to switch the Linked Window to the next folder item. Double-click the free space area to close the Linked Window and enter the underlined folder. Double-right-click to move up from the underlined folder. You can repeat similar steps in all Linked Windows.
+_Tip: You can also comfortably roll and click over the Item Counter, if it's enabled in the tool bar.
 
 * Force option to copy and move
 
@@ -15,9 +16,9 @@ It lapped over even margin spaces.
 * Key assign Shift Enter to switch Temp Filter from Reg Select +
 Useful!!
 
-* An option Linked Window +
-Like the column view of Finder of OSX but columns are windows in this.
-Assigned middle click of dirs to toggled into the mode Window Link.
+* Linked Window +
+Middle-click a folder item icon to browse the folder in a new browser window, https://github.com/jun7/rox-filer/wiki/Screenshots#linked-windows[>screen shot]. You can repeat similar steps in the Linked Window. You can middle-click the underlined folder item to enter the folder. Linked Windows can also be established https://github.com/jun7/rox-filer/wiki/Changes[from the toolbar].
+Linked Windows are inspired by the OSX Finder column view feature.
 
 * Alt + Left button support of the tool buttons +
 It was only for files and dirs.
