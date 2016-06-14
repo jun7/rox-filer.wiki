@@ -1,4 +1,4 @@
-* Faster file, in a case move. 5m -> 1m30s
+* Faster file move, in a case 5m -> 1m30s
 
 * Added a Sym link option using sympath +
 default is realpath -> realpath. option: realpath -> sympath
