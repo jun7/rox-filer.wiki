@@ -1,4 +1,4 @@
-* Change the cursor type on the items to hand
+* Changed the cursor type on the items to hand
 
 * Faster file move, in a case 5m -> 1m30s
 
