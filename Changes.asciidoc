@@ -1,6 +1,6 @@
 * Faster +
 In a case opening a dir having over 200000 items +
-first time 14 -> 3sec, secound time 10 -> 1sec. +
+first time 14 -> 3sec, second time 10 -> 1sec. +
 
 * Changed cursor type on the items to hand
 
