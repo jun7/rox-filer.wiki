@@ -40,7 +40,7 @@ This even reduces mamory usage. 220 -> 136
 And bit faster may be.
 
 * Draggable toolbar +
-Left: move, Middle: auto resize and reset temporary width, Right: temporary change of the Max Widths of Options.
+Left: move, Middle: auto resize and reset temporary name width, Right: temporary change of the Max Widths of file names of Options.
 
 * Transparent panels +
 
