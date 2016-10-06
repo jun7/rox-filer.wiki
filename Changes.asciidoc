@@ -3,7 +3,7 @@ In a case opening a dir having over 200000 items +
 first time 14 -> 3sec, second time 10 -> 1sec. +
 memory 918M -> 139M
 
-* Empty Dirs Pettern
+* Empty Dirs Background Pattern
 
 * Double click of free space of the views +
 when autoresized then expand to full size for dropping files
