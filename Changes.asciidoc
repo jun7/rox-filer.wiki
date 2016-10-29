@@ -11,7 +11,7 @@ memory 918M -> 139M
 * Empty Icon View Background Pattern
 
 * Double click of free space of the views +
-if view is already autoresized, expand to full size for dropping files
+If view is already autoresized, expand to full size for dropping files
 
 * Changed cursor type on the items to hand
 
