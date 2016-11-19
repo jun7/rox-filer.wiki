@@ -1,3 +1,6 @@
+* Output handlers of Mini Shell +
+options for stdout and errout of Mini Shell.
+
 * Draggable toolbar +
 Left: move, Middle: auto resize and reset temporary name width, Right: temporary change of the Max Widths of file names of Options.
 
