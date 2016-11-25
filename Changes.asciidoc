@@ -220,7 +220,8 @@ Changed to save basename as a title. Full path is not easily viewable.
 added an option Left it for window managers.
 
 * menu-customize +
-As the send to. And `.all' directory is for all types.
+As the send to. And `.all' directory is for all types. +
+Also `all' file in the MIME-types dir is for all non-executable files.
 
 * application icon from arch official package
 
