@@ -1,7 +1,3 @@
-![](img/top.png)
-
-
-
 ## Linked Windows
 ![](img/windowlink.png)
 
@@ -29,6 +25,7 @@ Assigned to scroll wheel on the Size of the Toolbar.
 ## Window icon
 
 ![](img/windowicon.png)
+![](img/top.png)
 
 ## user.label (Extended attributes)
 
