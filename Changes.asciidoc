@@ -1,18 +1,61 @@
-* An option Linked Window +
-Like the column view of Finder of OSX but columns are windows in this.
-Assigned middle click of dirs to toggled into the mode Window Link.
+* Output handlers of Mini Shell +
+Options for stdout and errout of Mini Shell.
+
+* Draggable toolbar +
+Left: move, Middle: auto resize and reset temporary name width, Right: temporary change of the Max Widths of file names of Options.
+
+* Faster & lighter +
+In a case opening a dir having over 200000 items +
+first time 14 -> 3sec, second time 10 -> 1sec. +
+memory 918M -> 139M
+
+* Draggable Empty Icon View
+
+* Empty Icon View Background Pattern
+
+* Double click of free space of the views +
+If view is already autoresized, expand to full size for dropping files
+
+* Changed cursor type on the items to hand
+
+* Faster file move, in a case 5m -> 1m30s
+
+* Added a Sym link option using sympath +
+default is realpath -> realpath. option: realpath -> sympath
+
+* Linked Window from the Tool Bar +
+You can quickly establish and navigate Linked Windows from the tool bar, https://github.com/jun7/rox-filer/wiki/Screenshots#linked-windows[>screen shot]. Place the mouse pointer over any free space in the tool bar, then roll the mouse wheel to open a Linked Window for the underlined folder item. Keep rolling to switch the Linked Window to the next folder item. Double-click the free space area to close the Linked Window and enter the underlined folder. Double-right-click to move up from the underlined folder. You can repeat similar steps in all Linked Windows.
+_Tip: You can also comfortably roll and click over the Item Counter, if it's enabled in the tool bar._ +
+Also: +
+Ctrl + wheel: in tool bar -> scroll icon view / in icon view -> switch linked window +
+Shift + wheel: scroll linked window.
+
+* Force option to copy and move
+
+* Max log size +
+100 per an action. It was very heavy.
+
+* Smaller dragging area +
+It lapped over even margin spaces.
+
+* Key assign Shift Enter to switch Temp Filter from Reg Select +
+Useful!!
+
+* Linked Window +
+Middle-click a folder item icon to browse the folder in a new browser window, https://github.com/jun7/rox-filer/wiki/Screenshots#linked-windows[>screen shot], which snaps to the right edge of the current window. You can middle-click the underlined folder item to enter the folder. Switching window focus to the Linked Window breaks the link. Linked Windows can also be established https://github.com/jun7/rox-filer/wiki/Changes[from the toolbar].
+Linked Windows are inspired by the OSX Finder column view feature.
 
 * Alt + Left button support of the tool buttons +
 It was only for files and dirs.
 
-* Change collate key to treat the dot(.) as a special. +
+* Changed collate key to treat the dot(.) as a special. +
 This even reduces mamory usage. 220 -> 136
 And bit faster may be.
 
-* Draggable toolbar +
-Left: move, Middle: auto resize, Right: resize.
-
 * Transparent panels +
+
+* Multi process +
+An option max procs for generating thumbs.
 
 * Multi Thread +
 May be fast. It is at first loading.
@@ -37,6 +80,7 @@ to recreate thumbs +
 
 * Resize when thumb progress bar shows +
 unexpected good +
+Also minibuffer. +
 
 * Dir thumbs option +
 Now, we don't have to use .DirIcons as thumbs. +
@@ -176,15 +220,13 @@ Changed to save basename as a title. Full path is not easily viewable.
 added an option Left it for window managers.
 
 * menu-customize +
-As the send to. And `.all' directory is for all types.
+As the send to. And `.all' directory is for all types. +
+Also `all' file in the MIME-types dir is for all non-executable files.
 
 * application icon from arch official package
 
 * thumbs dir is moved to `.cache' +
 There is a application that use .cache/thumbnails to share icons.
-
-* move positon of the `follow sym links' +
-I think it is important and space of under of sub menus is good for mouse pointer path.
 
 * key assign [a-z] to search +
 Other filers have this. Yes! I fail to notice '/'.

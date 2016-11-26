@@ -1,3 +1,7 @@
+## Linked Windows
+![](img/windowlink.png)
+
+
 ## Transparent View
 Panel
 
@@ -15,6 +19,8 @@ Icons View
 ## HUGE Icons
 ![](img/hugeicons2.png)
 ![](img/hugeicons.png)
+
+Assigned to scroll wheel on the Size of the Toolbar.
 
 ## Window icon
 
