@@ -1,6 +1,10 @@
+## Window icon
+
+![](img/top.png)
+![](img/windowicon.png)
+
 ## Linked Windows
 ![](img/windowlink.png)
-
 
 ## Transparent View
 Panel
@@ -21,11 +25,6 @@ Icons View
 ![](img/hugeicons.png)
 
 Assigned to scroll wheel on the Size of the Toolbar.
-
-## Window icon
-
-![](img/windowicon.png)
-![](img/top.png)
 
 ## user.label (Extended attributes)
 
