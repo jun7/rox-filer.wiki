@@ -16,7 +16,6 @@ Panel
 
 ## HUGE Icons
 ![](img/hugeicons2.png)
-![](img/hugeicons.png)
 
 Assigned to scroll wheel on the Size of the Toolbar.
 
