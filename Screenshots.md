@@ -11,11 +11,6 @@ Panel
 
 ![](img/panel.png)
 
-Icons View
-
-![](img/transparent2.png)
-![](img/transparent.png)
-
 ## Dir thumbs
 ![](img/dirthumb2.png)
 ![](img/dirthumb.png)
