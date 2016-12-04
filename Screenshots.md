@@ -13,7 +13,6 @@ Panel
 
 ## Dir thumbs
 ![](img/dirthumb2.png)
-![](img/dirthumb.png)
 
 ## HUGE Icons
 ![](img/hugeicons2.png)
