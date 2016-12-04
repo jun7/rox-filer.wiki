@@ -22,7 +22,6 @@ Assigned to scroll wheel on the Size of the Toolbar.
 ## user.label (Extended attributes)
 
 ![](img/label2.png)
-![](img/label.png)
 
 ## Tiny rox
 ![](img/compact.png)
