@@ -1,3 +1,5 @@
+* Accel keys on the "New" and custermised dir menu +
+
 * Output handlers of Mini Shell +
 Options for stdout and errout of Mini Shell.
 
