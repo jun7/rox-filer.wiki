@@ -1,16 +1,4 @@
 == Install:
-On Linux Mint, To compile rox using `ROX-Filer/AppRun --compile', dependencies are +
-autoconf, +
-libc6-dev, +
-libsm-dev, +
-libgtk2.0-dev, +
-libxml2-dev. + 
-Install them by use of Synaptic Package Manager.
-
-If your linux has Synaptic Package Manager, probably they are same.
-Even hasn't these names could be helpful.
-It Probably different but similar on your linux's package manager.
-
 For Arch linux, I've added PKGBUILD. Just use it.
 https://github.com/jun7/rox-filer/blob/master/PKGBUILD
 
