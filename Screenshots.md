@@ -6,6 +6,9 @@
 ## Linked Windows
 ![](img/windowlink.png)
 
+Middle click or scroll free area of the toolbar.  
+In the free area, double click left is enter, and right is up.
+
 ## Transparent View
 Panel
 
