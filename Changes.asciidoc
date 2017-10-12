@@ -7,7 +7,7 @@ Options for stdout and errout of Mini Shell.
 * Draggable toolbar +
 Left: move, Middle: auto resize and reset temporary name width, Right: temporary change of the Max Widths of file names of Options.
 
-* Faster & lighter (Icon View)+
+* Faster & lighter (Icon View) +
 In a case opening a dir having over 200000 items +
 first time 14 -> 3sec, second time 10 -> 1sec. +
 memory 918M -> 139M
