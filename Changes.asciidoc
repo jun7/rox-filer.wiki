@@ -1,4 +1,4 @@
-* Wink a selected item if only one when sorted +
+* Wink a selected item on icons view if only one when sorted +
 
 * Add an option 'newly comes first' +
 
