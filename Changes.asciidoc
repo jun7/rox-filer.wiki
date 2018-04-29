@@ -1,3 +1,5 @@
+* Add an option 'newly comes first' +
+
 * Accel keys on the "New" and customised dir menu +
 Now your own sh commands can have a shortcut key.
 
