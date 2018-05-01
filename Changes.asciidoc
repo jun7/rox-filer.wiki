@@ -1,3 +1,5 @@
+* Options adding numbers on copy/move dialog +
+
 * Wink a selected item on icons view if only one when sorted +
 
 * Add an option 'newly comes first' +
