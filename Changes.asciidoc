@@ -1,3 +1,7 @@
+* Faster file copy/move, in a case 5m -> 1m30s +
+Now rox's copy/move matches other filers.
+And progress bar for each files.
+
 * Icons of the bookmark menu +
 
 * Options adding numbers on copy/move dialog +
@@ -28,8 +32,6 @@ memory 918M -> 139M
 If view is already autoresized, expand to full size for dropping files
 
 * Changed cursor type on the items to hand
-
-* Faster file move, in a case 5m -> 1m30s
 
 * Added a Sym link option using sympath +
 default is realpath -> realpath. option: realpath -> sympath
