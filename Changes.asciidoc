@@ -1,5 +1,4 @@
 * Faster file copy/move, in a case 5m -> 1m30s +
-Now rox's copy/move matches other filers.
 And progress bar for each files.
 
 * Icons of the bookmark menu +
