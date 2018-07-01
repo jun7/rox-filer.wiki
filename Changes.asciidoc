@@ -3,7 +3,8 @@
 copy and move
 
 * parents monitor +
-notify of parent directories move
+notify of parent directories move +
+and double click on missing(red) icons view to close the windows.
 
 * Remove missing alert dialogs
 
