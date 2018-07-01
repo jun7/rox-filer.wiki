@@ -5,7 +5,7 @@ copy and move
 * parents monitor +
 notify of parent directories move
 
-* Remove missing alert dialogs
+* Remove missing alert dialogs +
 and double click on missing(red) icons view to close the windows.
 
 * Faster file copy/move, in a case 5m -> 1m30s +
