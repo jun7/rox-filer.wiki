@@ -1,6 +1,9 @@
+* Wink option of copy/move/link
+
 * pulled woodenshoe-wi's changes +
-'Close window when dir missing' option and +
-copy and move
+'Close window when dir missing' option +
+Copy and move options +
+Disabling of colums
 
 * Remove missing alert dialogs +
 and double click on missing(red) icons view to close the windows.
