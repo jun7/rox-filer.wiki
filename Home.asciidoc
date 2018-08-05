@@ -60,7 +60,7 @@ done >> ~/Desktop/FileList
 ----
 
 == etc for .inode of the SendTo
-tip: In the SendTo we can use directories.
+tip: In the SendTo we can use directories. +
 tip: If you add '\_' to file name, then the char after '_' will be an access key.
 
 ==== DU
