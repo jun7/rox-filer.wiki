@@ -25,8 +25,10 @@ done
 <1> foobar is directory name
 
 == Copy and Paste
+There are scripts for it +
+http://murga-linux.com/puppy/viewtopic.php?search_id=212876136&t=111880&start=15
 
-You can make your own Copy & Paste like this:
+or also like this:
 
 .MakeList.sh
 ----
@@ -82,4 +84,3 @@ find -type f -name "$1" | xargs grep -i "$INPUT" | less -i
 ----
 exec roxterm -T "find * $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*\""
 ----
-
