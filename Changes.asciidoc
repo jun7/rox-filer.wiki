@@ -8,7 +8,7 @@ Disabling of colums
 * Remove missing alert dialogs +
 and double click on missing(red) icons view to close the windows.
 
-* Faster file copy/move, in a case 5m -> 1m30s +
+* Faster file copy/move, in a case 10000 files 20s -> 2s +
 And progress bar for each files.
 
 * Icons of the bookmark menu +
