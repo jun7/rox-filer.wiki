@@ -4,6 +4,7 @@
 'Close window when dir missing' option +
 Copy and move options +
 Disabling of colums +
+Improved select-ability in list view +
 Copy And Paste (based on dtomas's commits)
 
 * Remove missing alert dialogs +
