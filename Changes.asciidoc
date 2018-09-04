@@ -3,7 +3,8 @@
 * pulled woodenshoe-wi's changes +
 'Close window when dir missing' option +
 Copy and move options +
-Disabling of colums
+Disabling of colums +
+Copy And Paste (based on dtomas's commits)
 
 * Remove missing alert dialogs +
 and double click on missing(red) icons view to close the windows.
