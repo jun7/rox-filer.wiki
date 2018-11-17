@@ -25,10 +25,7 @@ done
 <1> foobar is directory name
 
 == Copy and Paste
-There are scripts for it +
-http://murga-linux.com/puppy/viewtopic.php?search_id=212876136&t=111880&start=15
-
-or also like this:
+You can make your own copy and paste
 
 .MakeList.sh
 ----
