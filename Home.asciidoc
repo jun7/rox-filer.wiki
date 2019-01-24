@@ -81,3 +81,24 @@ find -type f -name "$1" | xargs grep -i "$INPUT" | less -i
 ----
 exec roxterm -T "find * $@" -e bash -c "cd \"$@\"; $(dirname $0)/.search \"*\""
 ----
+
+== Thumbnailer
+~/.config/rox.sourcefoge.net/MIME-thumb
+
+.video
+----
+exec ffmpegthumbnailer -i "$1" -o "$2" -s $3 -c jpeg
+----
+ffmpegthumbnailer is really fast.
+
+
+.audio
+----
+inf=$1
+outf=$2
+size=$3
+
+ffmpeg -i "$inf" \
+	-vf scale=$size:$size:force_original_aspect_ratio=decrease \
+	-f image2 "$outf"
+----
